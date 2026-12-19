@@ -2,11 +2,11 @@
 
 After a landing-page update, you want to know whether people searching for a particular term can find the page. A useful observation includes the query, country, language, capture time, and URL that ranked. A position on its own leaves you guessing which page or market changed.
 
-This Ace Data Cloud tutorial adapts our [daily SEO monitoring article](https://platform.acedata.cloud/blog/serp-api-daily-seo-rank-monitor?lang=en) into a single-keyword Python example. It requests the first 10 organic results for US English, finds the highest-ranked page on your domain or its subdomains, and appends the observation to a local JSON Lines file.
+This Ace Data Cloud tutorial adapts our [daily SEO monitoring article](https://platform.acedata.cloud/blog/serp-api-daily-seo-rank-monitor?lang=en&utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=serp_rank_monitor_readme_source_blog) into a single-keyword Python example. It requests the first 10 organic results for US English, finds the highest-ranked page on your domain or its subdomains, and appends the observation to a local JSON Lines file.
 
 ## Run one observation
 
-Use Python 3.9 or later and an Ace Data Cloud API token with access to Google SERP. Set the token in the environment variable `ACEDATACLOUD_API_TOKEN`. Each invocation makes one API request. [Google SERP API reference](https://platform.acedata.cloud/documents/serp-google)
+Use Python 3.9 or later and an Ace Data Cloud API token with access to Google SERP. Set the token in the environment variable `ACEDATACLOUD_API_TOKEN`. Each invocation makes one API request. [Google SERP API reference](https://platform.acedata.cloud/documents/serp-google?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=serp_rank_monitor_readme_docs)
 
 Save the following as `rank_check.py`.
 
@@ -98,4 +98,4 @@ python3 rank_check.py "x402 protocol documentation" x402.org
 
 Compare two positions only when both records say `found` and their domain and request settings match. A move from 8 to 5 is a three-position rise in that sample. When a later observation has no match, report that the domain dropped out of the returned results. The actual position beyond that window is unknown.
 
-For a larger keyword list, the original guide covers storing the full response in SQLite and estimating requests across keywords, markets, and pages. [Original Ace Data Cloud article](https://platform.acedata.cloud/blog/serp-api-daily-seo-rank-monitor?lang=en)
+For a larger keyword list, the original guide covers storing the full response in SQLite and estimating requests across keywords, markets, and pages. [Original Ace Data Cloud article](https://platform.acedata.cloud/blog/serp-api-daily-seo-rank-monitor?lang=en&utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=serp_rank_monitor_readme_source_blog)
